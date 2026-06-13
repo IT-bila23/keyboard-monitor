@@ -1,2 +1,18 @@
-# keyboard-monitor
-Python-based keyboard input monitoring simulator built for educational cybersecurity purposes. Demonstrates how keystroke capture works to help defenders understand endpoint threats, malware behavior, and detection techniques. Designed for security research, blue team training, and malware analysis practice.
+# Keyboard Input Monitor (Educational)
+
+This project demonstrates how keyboard input events can be captured using Python for educational and defensive cybersecurity learning.
+
+## Purpose
+- Understand keyboard event handling
+- Learn endpoint monitoring basics
+- Explore how malicious keyloggers work so defenders can detect them
+
+## Disclaimer
+This project is for educational purposes only.
+Do not use it on systems without permission.
+
+## Requirements
+pip install pynput
+
+## Run
+python main.py
